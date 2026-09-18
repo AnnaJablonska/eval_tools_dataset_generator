@@ -1,0 +1,20 @@
+# Dataset Generation Settings
+dimension_file: "data/dimensions.json"
+tuples_prompt_template: "prompts/generate_tuples_prompt.txt"
+queries_prompt_template: "prompts/generate_queries_prompt.txt"
+num_tuples: 1
+num_queries_per_tuple: 1
+# model_name: "gemini/gemini-1.5-flash" # or "gemini/gemini-1.5-pro"
+model_name: "gpt-4o-mini"
+dataset_output_csv: "results/synthetic_queries.csv"
+max_workers: 1
+
+# Agent Response Generation Settings
+#agent_model: "gemini/gemini-1.5-flash"  # or "gemini/gemini-1.5-pro"
+agent_model: "gpt-4o-mini"
+agent_prompt_template: "prompts/agent_response_prompt.txt"
+agent_input_csv: "results/synthetic_queries.csv"
+agent_output_csv: "results/complete_dataset.csv"
+agent_name: "AI Assistant"
+agent_personality: "helpful and professional"
+agent_expertise: "general knowledge"

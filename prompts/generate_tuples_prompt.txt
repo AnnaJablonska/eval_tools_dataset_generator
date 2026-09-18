@@ -1,0 +1,16 @@
+Generate {{num}} different user context combinations for an AI assistant based on the following dimensions:
+{{dimension_json}}
+
+Each combination should represent a realistic user scenario with different preferences and constraints.
+
+Return only a JSON object in this format:
+
+{
+  "tuples": [
+    {
+      // Use the actual dimension names from your JSON
+      // Each field should contain one of the values from the corresponding dimension
+    },
+    ...
+  ]
+} 

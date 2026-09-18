@@ -1,0 +1,26 @@
+Generate {{num}} natural language queries for an AI assistant based on the following user context:
+{{dimension_json}}
+
+Each query should:
+1. Sound like a real user asking for help
+2. Reflect all the given characteristics from the context
+3. Vary in tone, formality, and length
+4. Include natural variations such as:
+   - all lowercase
+   - missing punctuation
+   - emojis or slang
+   - small typos
+   - uppercase or mixed caps
+   - polite vs. direct
+   - proper vs. short text-style
+
+Return only a JSON object in this format:
+
+{
+  "queries": [
+    "Example query 1",
+    "example query 2",
+    "EXAMPLE QUERY 3",
+    ...
+  ]
+}

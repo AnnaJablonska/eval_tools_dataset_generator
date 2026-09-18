@@ -1,0 +1,8 @@
+- multilanguage support
+- UI for labeling
+- UI for tagging errors
+- generate erros list
+- datasets splitting for test/golden set/productions datasets
+- ? generating datasets from csv/pdf or any other format whare we got examples of datasets from production - to discuss
+- playground for prompts?dimensions? 
+- check function tool? 

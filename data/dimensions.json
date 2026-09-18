@@ -1,0 +1,35 @@
+{
+    "DietaryRestrictions": [
+        "vegan",
+        "vegetarian",
+        "gluten-free",
+        "dairy-free",
+        "keto",
+        "no restrictions"
+    ],
+    "Ingredients": [
+        "must_use_specific: chicken, rice",
+        "general_pantry",
+        "no_specific_ingredients"
+    ],
+    "CuisinePreference": [
+        "any_cuisine",
+        "specific_cuisine: thai",
+        "avoid_specific: spicy"
+    ],
+    "SkillLevelEffort": [
+        "beginner_easy_low_effort",
+        "intermediate_moderate_effort",
+        "advanced_complex_high_effort"
+    ],
+    "TimeAvailability": [
+        "quick_under_30_mins",
+        "moderate_30_to_60_mins",
+        "flexible_no_time_constraint"
+    ],
+    "QueryStyleAndDetail": [
+        "short_keywords_minimal_detail",
+        "natural_question_moderate_detail",
+        "detailed_request_high_detail"
+    ]
+}
